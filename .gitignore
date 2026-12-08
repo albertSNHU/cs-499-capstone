@@ -1,0 +1,49 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/db.sqlite3
+backend/db.sqlite3-*
+backend/media/
+
+# Local persistent data
+data/
+
+# Coursework assignments
+/assignments/
+/narratives/
+
+# Frontend generated files
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Original artifact local runtime files
+original/backend/db.sqlite3
+original/backend/db.sqlite3-*
+original/backend/media/
+original/backend/staticfiles/*
+!original/backend/staticfiles/.gitkeep
+original/frontend/node_modules/
+original/frontend/.next/
+original/frontend/.swc/
+original/frontend/out/
+original/frontend/coverage/
+original/frontend/playwright-report/
+original/frontend/test-results/
+original/frontend/next-env.d.ts
+
+# Runtime output
+*.log
+.run/

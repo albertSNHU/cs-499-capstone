@@ -1,0 +1,56 @@
+/* Arrange the palette and scrollable cell editor side by side, stacking them on small screens. */
+.workspace {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--mantine-spacing-lg);
+}
+
+.editor {
+  min-width: 0;
+}
+
+.plantList {
+
+  /* Keep long catalogs scrollable without extending the entire workspace. */
+  max-height: 480px;
+  overflow-y: auto;
+}
+
+.plant {
+  cursor: grab;
+  flex-shrink: 0;
+}
+
+.plant:active {
+  cursor: grabbing;
+}
+
+.gridScroll {
+  overflow: auto;
+  max-width: 100%;
+  padding: 4px;
+}
+
+.dropTarget {
+  outline: 2px solid var(--mantine-color-green-6);
+  outline-offset: -2px;
+  background: var(--mantine-color-green-light);
+}
+
+.dropBlocked {
+  outline: 2px solid var(--mantine-color-red-6);
+  outline-offset: -2px;
+  background: var(--mantine-color-red-light);
+}
+
+/* At the narrow-screen breakpoint, reserve more vertical space for the garden itself. */
+@media (max-width: 48em) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .plantList {
+    max-height: 220px;
+  }
+}

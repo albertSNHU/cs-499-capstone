@@ -1,0 +1,408 @@
+[
+  {
+    "model": "plants.plant",
+    "pk": 1,
+    "fields": {
+      "name": "[Fictional demo] Basil",
+      "care_notes": "Invented recommendation examples, not gardening advice.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 1,
+    "fields": {
+      "name": "[Fictional demo] basil pot 1",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 1,
+    "fields": {
+      "plant": 1,
+      "container": 1,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "full_sun",
+      "soil": "loamy",
+      "growing_zone": 7,
+      "outcome_rating": 5,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 2,
+    "fields": {
+      "name": "[Fictional demo] basil pot 2",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 2,
+    "fields": {
+      "plant": 1,
+      "container": 2,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "full_sun",
+      "soil": "loamy",
+      "growing_zone": 7,
+      "outcome_rating": 4,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 3,
+    "fields": {
+      "name": "[Fictional demo] basil pot 3",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 3,
+    "fields": {
+      "plant": 1,
+      "container": 3,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "full_sun",
+      "soil": "sandy",
+      "growing_zone": 7,
+      "outcome_rating": 3,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plants.plant",
+    "pk": 2,
+    "fields": {
+      "name": "[Fictional demo] One perfect result",
+      "care_notes": "Invented recommendation examples, not gardening advice.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 4,
+    "fields": {
+      "name": "[Fictional demo] perfect pot 1",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 4,
+    "fields": {
+      "plant": 2,
+      "container": 4,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "full_sun",
+      "soil": "loamy",
+      "growing_zone": 7,
+      "outcome_rating": 5,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plants.plant",
+    "pk": 3,
+    "fields": {
+      "name": "[Fictional demo] Sparse lettuce",
+      "care_notes": "Invented recommendation examples, not gardening advice.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 5,
+    "fields": {
+      "name": "[Fictional demo] sparse pot 1",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 5,
+    "fields": {
+      "plant": 3,
+      "container": 5,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "shade",
+      "soil": "silty",
+      "growing_zone": 4,
+      "outcome_rating": 5,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 6,
+    "fields": {
+      "name": "[Fictional demo] sparse pot 2",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 6,
+    "fields": {
+      "plant": 3,
+      "container": 6,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "shade",
+      "soil": "silty",
+      "growing_zone": 4,
+      "outcome_rating": 4,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plants.plant",
+    "pk": 4,
+    "fields": {
+      "name": "[Fictional demo] Struggling radish",
+      "care_notes": "Invented recommendation examples, not gardening advice.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 7,
+    "fields": {
+      "name": "[Fictional demo] poor pot 1",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 7,
+    "fields": {
+      "plant": 4,
+      "container": 7,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "partial_sun_shade",
+      "soil": "clay",
+      "growing_zone": 9,
+      "outcome_rating": 1,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 8,
+    "fields": {
+      "name": "[Fictional demo] poor pot 2",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 8,
+    "fields": {
+      "plant": 4,
+      "container": 8,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "partial_sun_shade",
+      "soil": "clay",
+      "growing_zone": 9,
+      "outcome_rating": 2,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 9,
+    "fields": {
+      "name": "[Fictional demo] poor pot 3",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 9,
+    "fields": {
+      "plant": 4,
+      "container": 9,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "partial_sun_shade",
+      "soil": "clay",
+      "growing_zone": 9,
+      "outcome_rating": 2,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plants.plant",
+    "pk": 5,
+    "fields": {
+      "name": "[Fictional demo] Excluded incomplete",
+      "care_notes": "Fictional exclusion example.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 10,
+    "fields": {
+      "name": "[Fictional demo] Excluded incomplete pot",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 10,
+    "fields": {
+      "plant": 5,
+      "container": 10,
+      "status": "completed",
+      "start_date": "2020-01-01",
+      "start_method": "seed",
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "full_sun",
+      "soil": "loamy",
+      "growing_zone": 7,
+      "outcome_rating": null,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plants.plant",
+    "pk": 6,
+    "fields": {
+      "name": "[Fictional demo] Excluded planned",
+      "care_notes": "Fictional exclusion example.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 11,
+    "fields": {
+      "name": "[Fictional demo] Excluded planned pot",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 11,
+    "fields": {
+      "plant": 6,
+      "container": 11,
+      "status": "planned",
+      "start_date": null,
+      "start_method": null,
+      "end_date": null,
+      "result_summary": "",
+      "sunlight": "full_sun",
+      "soil": "loamy",
+      "growing_zone": 7,
+      "outcome_rating": null,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "plants.plant",
+    "pk": 7,
+    "fields": {
+      "name": "[Fictional demo] Excluded abandoned",
+      "care_notes": "Fictional exclusion example.",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "containers.container",
+    "pk": 12,
+    "fields": {
+      "name": "[Fictional demo] Excluded abandoned pot",
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "growing_trials.growingtrial",
+    "pk": 12,
+    "fields": {
+      "plant": 7,
+      "container": 12,
+      "status": "abandoned",
+      "start_date": null,
+      "start_method": null,
+      "end_date": "2020-02-01",
+      "result_summary": "FICTIONAL DEMO: invented outcome for testing recommendations.",
+      "sunlight": "full_sun",
+      "soil": "loamy",
+      "growing_zone": 7,
+      "outcome_rating": null,
+      "created_at": "2020-02-01T00:00:00Z",
+      "updated_at": "2020-02-01T00:00:00Z"
+    }
+  }
+]

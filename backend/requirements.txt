@@ -1,0 +1,31 @@
+# Pin the backend runtime and test environment, including transitive dependencies.
+# Django/Strawberry serve the API; Pillow and django-storages handle photos; pytest verifies behavior.
+asgiref==3.13.0
+boto3==1.43.123
+botocore==1.43.123
+colorama==0.4.6
+cross-web==0.7.0
+Django==6.0.10
+django-environ==0.14.0
+django-storages==1.14.6
+graphql-core==3.3.1
+iniconfig==2.3.1
+jmespath==1.1.0
+packaging==26.3
+pillow==13.0.0
+pluggy==1.7.0
+psycopg==3.3.7
+psycopg-binary==3.3.7
+Pygments==2.21.0
+pytest==9.2.0
+pytest-django==4.14.0
+python-dateutil==2.9.0.post0
+s3transfer==0.19.3
+six==1.17.0
+sqlparse==0.6.1
+strawberry-graphql==0.339.1
+strawberry-graphql-django==0.93.0
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+whitenoise==6.12.0
